@@ -67,22 +67,33 @@
 
 ---
 
-## 6. Current Status & Remaining Work
-- **Completed**: Core app, Supabase Auth + RLS, GitHub push, Vercel deployment, **Stats Math** (`75%`), and **Export Excel** (`pantryguard-items.csv`).
-- **Remaining**: Run **Urgency Sort**, **+7d Preset**, **Restock Flow**, **Empty State**, and **Import Excel** on a clean demo account, and capture the remaining screenshots below.
+## 6. Current Status
+- **Completed**: Core app, Supabase Auth + RLS, GitHub push, Vercel deployment, and all 7 QA tests (**Empty State**, **+7d Preset**, **Urgency Sort**, **Restock Flow**, **Export Excel**, **Import Excel**, and **Stats Math** at `75%`) verified on `https://pantry-guard.vercel.app`.
 
 ---
 
-## 7. Screenshot Placeholders (Demo Account)
-> Add the following screenshots from a clean demo account into `docs/screenshots/`:
+## 7. Screenshots (Verified on Live App)
 
-- `docs/screenshots/02-dashboard.png` — Main dashboard showing active items, search bar, and location tabs (`All`, `Fridge`, `Freezer`, `Pantry`, `Medicine`).
-- `docs/screenshots/03-quick-add.png` — Quick-Add modal with `+3d`, `+7d`, `+14d`, `+30d`, `+6m` preset chips and `+7d` selected.
-- `docs/screenshots/04-shopping-list.png` — Shopping List showing an item added via **Add to Restock**.
-- `docs/screenshots/05-stats.png` — Dashboard stats cards showing **Consumed**, **Wasted**, and **Used Before Expiry %** (`75%`).
-- `docs/screenshots/06-settings-excel.png` — Settings page showing **Export Excel** and **Import Excel** buttons with the column format hint.
-- `docs/screenshots/07-empty-state.png` — Empty **Medicine** tab showing the empty state message and **+ Add Item** button.
-- `docs/screenshots/08-urgency-sort.png` — Active feed sorted soonest-first with Red (expired), Amber (≤ 5 days), and Green (> 5 days) items.
+![PantryGuard dashboard](screenshots/02-dashboard.png)
+*Figure 2: Main dashboard showing active items, search bar, and location tabs (`docs/screenshots/02-dashboard.png`).*
+
+![PantryGuard Quick-Add modal](screenshots/03-quick-add.png)
+*Figure 3: Quick-Add modal with `+7d` preset selected (`docs/screenshots/03-quick-add.png`).*
+
+![PantryGuard Shopping List](screenshots/04-shopping-list.png)
+*Figure 4: Shopping List showing `QA Milk` added via Add to Restock (`docs/screenshots/04-shopping-list.png`).*
+
+![PantryGuard Stats](screenshots/05-stats.png)
+*Figure 5: Dashboard stats showing Consumed = 3, Wasted = 1, Used Before Expiry = 75% (`docs/screenshots/05-stats.png`).*
+
+![PantryGuard Settings Excel Export/Import](screenshots/06-settings-excel.png)
+*Figure 6: Settings page with Export Excel and Import Excel CSV controls (`docs/screenshots/06-settings-excel.png`).*
+
+![PantryGuard Empty State](screenshots/07-empty-state.png)
+*Figure 7: Empty dashboard state with + Add Item button (`docs/screenshots/07-empty-state.png`).*
+
+![PantryGuard Urgency Sort](screenshots/08-urgency-sort.png)
+*Figure 8: Urgency-sorted feed showing Red (expired), Amber (≤ 5 days), and Green (> 5 days) items (`docs/screenshots/08-urgency-sort.png`).*
 
 ---
 
